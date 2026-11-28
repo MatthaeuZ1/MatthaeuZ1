@@ -2,8 +2,7 @@
 
 Seja bem-vindo(a) ao meu espaço! 
 
-◇
-
+&nbsp;
 
 # 𝙎𝙊𝘾𝙄𝘼𝙇
 
