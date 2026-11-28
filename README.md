@@ -1,7 +1,6 @@
 # 𝙀 𝙖𝙞́, 𝙚𝙪 𝙨𝙤𝙪 𝙏𝙝𝙚𝙪𝙯 👋 
 
 Seja bem-vindo(a) ao meu espaço! 
-
 &nbsp;
 
 # 𝙎𝙊𝘾𝙄𝘼𝙇
